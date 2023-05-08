@@ -46,63 +46,63 @@
 ![grafik](https://user-images.githubusercontent.com/121950416/236862062-139ff851-74b5-447d-9e8a-4a743307aea6.png)
 
 ## Primary Use Case 7 Search by Kierstein
-Name:
+**Name:**
 7, Search Document
 
-Goal:
+**Goal:**
 Return a list of documents based on input from the user
 
-Actors:
+**Actors:**
 User: either Owner or Authorized, System: the software that manages documents
 
-Preconditions:
+**Preconditions:**
 The owner is registered and documents are uploaded
 
-Success End Condition:
+**Success End Condition:**
 All documents related to the users input show up
 
-Failed End Condition:
+**Failed End Condition:**
 Inform the user that the search was not successful and he should try again
 
-Trigger:
+**Trigger:**
 User selects search from a menu
 
-Main Success Scenario:
+**Main Success Scenario:**
 1. The user selects search 
 2. The user gives input 
 3. The system returns a list of documents related to the input
 
-Extensions:
+**Extensions:**
 3a. The system can’t find any related documents (return to step 2)
 
-Sub-Variations:
+**Sub-Variations:**
 
-Related Information: Performance Requirement: The system shall be able to return the list of documents within 1 second
+**Related Information: Performance Requirement:** The system shall be able to return the list of documents within 1 second
 
 ## Primary Use Case 5 View by Tatar 
-Name: 5 View
+**Name:** 5 View
 
-Goal: Viewing all owned doucments. Viewing not owned document after request
+**Goal:** Viewing all owned doucments. Viewing not owned document after request
 
-Actors: User( Owner (Patient), Autorized( Nurse, Doctor) )
+**Actors:** User( Owner (Patient), Autorized( Nurse, Doctor) )
 
-Preconditions: User is already registerd. Owner already uploaded file and file
+**Preconditions:** User is already registerd. Owner already uploaded file and file
 form. Authorized has an accepted request
 
-Success End Condition: User viewed wanted document
+**Success End Condition:** User viewed wanted document
 
-Failed End Condition: Viewing wrong document / document missing
+**Failed End Condition:** Viewing wrong document / document missing
 
-Trigger: User is searching for an document. Information that the document may
+**Trigger:** User is searching for an document. Information that the document may
 possess needs to be viewed. Preview before printing
 
-Main Success Scenario:
+**Main Success Scenario:**
 1. User found wanted Document after Search and wants to view it
 2. Authorized places request for viewing rights.
 3. Authorized is accepted to view the document
 4. The document is viewed on the screen
 
-Extensions:
+**Extensions:**
 3a. The Authorized got no answer on the request (repeat 2)
 3b. The Authorized got declined.
 3b1. User gives up and looks for a different Document which may also have the
@@ -110,42 +110,42 @@ information (continue with 1)
 4a. wrong document is viewed or document is damaged
 4a1. Viewer alerts owner (if not owner)
 
-Sub-Variants: 6. Viewer may use device which cant view the Document types
+**Sub-Variants:** 6. Viewer may use device which cant view the Document types
 
-Related information: Devices should support Document type viewing. Document
+**Related information:** Devices should support Document type viewing. Document
 need to be in good quality. Viewing should not need to load longer than 5
 seconds. Viewing field needs to be big enough to see all important details
 
 ## Primary Use Case 8 Manage Authorization by Aslanmirza
 ![grafik](https://user-images.githubusercontent.com/121950416/236864471-a3d1a743-7cf0-48c2-822f-9107aa902db8.png)
 
-Name: Manage Authorization #8
+**Name:** Manage Authorization #8
 
-Goal: Manage and control access to resources within a system based on user authorization levels.
+**Goal:** Manage and control access to resources within a system based on user authorization levels.
 
-Actors: Owner, Authorized User, Not Authorized User
+**Actors:** Owner, Authorized User, Not Authorized User
 
-Preconditions: The Owner has the necessary privileges to manage authorizations.
+**Preconditions:** The Owner has the necessary privileges to manage authorizations.
 
-Success End Condition:
+**Success End Condition:**
 The Owner successfully adds or removes authorizations for users.
 Authorized Users access and interact with resources according to their granted permissions.
 Not Authorized Users are denied access to restricted resources.
 
-Failed End Condition:
+**Failed End Condition:**
 The Owner fails to add or remove authorizations for users.
 Authorized Users are unable to access resources according to their granted permissions.
 Not Authorized Users gain access to restricted resources.
 
-Trigger: The Owner, Authorized User, or Not Authorized User attempts to access or manage resources within the system.
+**Trigger:** The Owner, Authorized User, or Not Authorized User attempts to access or manage resources within the system.
 
-Main Success Scenario:
+**Main Success Scenario:**
 1.	The Owner adds or removes authorization for a user.
 2.	The user's authorization status is updated accordingly in the system.
 3.	Authorized Users access resources according to their granted permissions.
 4.	Not Authorized Users are denied access to restricted resources.
 
-Extensions: 
+**Extensions:**
 1a. The Owner needs to modify the authorization level of an existing user.
 
 1a1. The Owner updates the user's authorization level, granting or revoking specific permissions.
@@ -154,36 +154,36 @@ Extensions:
 
 2a1. The Owner reviews the request and decides whether to grant or deny the additional permissions.
 
-Sub-Variants: None
+**Sub-Variants: None**
 
-Related Information:
+**Related Information:**
 The authorizations are role-based.
 Periodic review of user authorizations to ensure they remain up-to-date and relevant.
 
 ## Quality Requirements and Constraints by Aslanmirza
 
-Quality Requirements:
+**Quality Requirements:**
 
-Security:
+**Security:**
 All user authorizations information have to be stored and transmitted securely, using encryption methods and secure protocols. 
 
-Usability:
+**Usability:**
 Easy user interface for managing authorizations.
 Clear error messages and notifications for users when actions related to authorizations fail or when unauthorized access is attempted.
 
-Performance:
+**Performance:**
 Must be able to process authorization requests and updates quickly and efficiently, ensuring minimal delays for users accessing resources.
 The system should be scalable to handle a large number of users and authorization levels without impacting performance.
 
-Reliability:
+**Reliability:**
 The system should provide consistent and accurate authorization management, preventing any inconsistencies or errors in user permissions.
 Regular backups and recovery procedures should be in place to maintain data integrity and ensure smooth operation in case of system failures or other issues.
 
-Maintainability:
+**Maintainability:**
 Well-structured code to allow easy updates, bug fixes, and enhancements.
 Documentation should be thorough and up-to-date.
 
-Constraints:
+**Constraints:**
 
 Budget
 Time
