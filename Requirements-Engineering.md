@@ -184,6 +184,7 @@ Well-structured code to allow easy updates, bug fixes, and enhancements.
 Documentation should be thorough and up-to-date.
 
 Constraints:
+
 Budget
 Time
 Resource Availbility
