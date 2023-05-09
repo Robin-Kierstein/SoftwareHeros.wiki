@@ -151,6 +151,7 @@ seconds. Viewing field needs to be big enough to see all important details
 4.	In the system, External Users access resources according to their granted permissions.
 
 **Extensions:**
+
 2a. The Owner needs to modify the authorization level of an existing user in the system.
 
 2a1. The Owner updates the user's authorization level, granting or revoking specific permissions in the system. (Continue with step 3)
@@ -164,7 +165,7 @@ seconds. Viewing field needs to be big enough to see all important details
 4a2. The Owner reviews the request and decides to deny the additional permissions in the System. 
 (Continue with step 4)
 
-**Sub-Variants: None**
+**Sub-Variants:** None
 
 **Related Information:**
 * The authorizations are role-based.
