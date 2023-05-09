@@ -169,7 +169,7 @@ seconds. Viewing field needs to be big enough to see all important details
 
 **Related Information:**
 * The authorizations are role-based.
-* Periodic review from the Owner of user authorizations in the system to ensure they remain up-to-date and relevant.
+* Periodic review from the Owner of external user authorizations in the system to ensure they remain up-to-date and relevant.
 
 ## Quality Requirements and Constraints by Aslanmirza
 
