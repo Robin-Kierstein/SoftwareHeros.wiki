@@ -132,40 +132,43 @@ seconds. Viewing field needs to be big enough to see all important details
 **Preconditions:** The Owner has the necessary privileges to manage authorizations.
 
 **Success End Condition:**
-* The Owner successfully adds authorizations for external users.
-* The Owner successfully removes authorizations for external users.
-* External users access to resources according to their granted permissions.
-* External users interact with resources according to their granted permissions.
-* External users that are not received authorization are denied access to restricted resources.
+* The Owner successfully adds authorizations for external users in the system.
+* The Owner successfully removes authorizations for external users in the system.
+* External users access to resources according to their granted permissions in the system.
+* External users interact with resources according to their granted permissions in the system.
+* External users that are not received authorization are denied access to restricted resources in the system.
 
 
 **Failed End Condition:**
-The Owner fails to add or remove authorizations for users.
-Authorized Users are unable to access resources according to their granted permissions.
-Not Authorized Users gain access to restricted resources.
+* The System has not updated the authorization for the external users, and the Owner has not made any changes to the authorization.
 
-**Trigger:** The Owner, Authorized User, or Not Authorized User attempts to access or manage resources within the system.
+**Trigger:** The Owner,External User attempts to access or manage resources within the system.
 
 **Main Success Scenario:**
-1.	The Owner adds or removes authorization for a user.
-2.	The user's authorization status is updated accordingly in the system.
-3.	Authorized Users access resources according to their granted permissions.
-4.	Not Authorized Users are denied access to restricted resources.
+1.	In the system, the External User send a request to receive authorization.
+2.	In the system, the Owner adds authorization for a user.
+3.	In the system, the user's authorization status is updated accordingly.
+4.	In the system, External Users access resources according to their granted permissions.
 
 **Extensions:**
-1a. The Owner needs to modify the authorization level of an existing user.
+2a. The Owner needs to modify the authorization level of an existing user in the system.
 
-1a1. The Owner updates the user's authorization level, granting or revoking specific permissions.
+2a1. The Owner updates the user's authorization level, granting or revoking specific permissions in the system. (Continue with step 3)
 
-2a. Authorized User requests additional permissions.
+2a2. The Owner can remove the authorization for a user in the system. (Continue with step 1)
 
-2a1. The Owner reviews the request and decides whether to grant or deny the additional permissions.
+4a. Authorized User requests additional permissions in the system.
+
+4a1. The Owner reviews the request and decides to grant the additional permissions in the system. 
+
+4a2. The Owner reviews the request and decides to deny the additional permissions in the System. 
+(Continue with step 4)
 
 **Sub-Variants: None**
 
 **Related Information:**
-The authorizations are role-based.
-Periodic review of user authorizations to ensure they remain up-to-date and relevant.
+* The authorizations are role-based.
+* Periodic review from the Owner of user authorizations in the system to ensure they remain up-to-date and relevant.
 
 ## Quality Requirements and Constraints by Aslanmirza
 
