@@ -185,6 +185,6 @@ Documentation should be thorough and up-to-date.
 
 **Constraints:**
 
-Budget
-Time
-Resource Availbility
+* Budget
+* Time
+* Resource Availbility
