@@ -43,7 +43,8 @@
 ![grafik](https://user-images.githubusercontent.com/121950416/236854501-d1bcd95c-7c98-48bd-8de0-2a65a33e82cb.png)
 
 ## Use Case Diagram by Aslanmirza, Tatar, Alnjjar, Kierstein
-![grafik](https://user-images.githubusercontent.com/121950416/236862062-139ff851-74b5-447d-9e8a-4a743307aea6.png)
+![Document Management Screenshot](https://github.com/Robin-Kierstein/SoftwareHeros/assets/95697472/d899a088-8b63-403e-8b00-088b3b8cc246)
+
 
 ## Primary Use Case 7 Search by Kierstein
 **Name:**
@@ -121,7 +122,8 @@ need to be in good quality. Viewing should not need to load longer than 5
 seconds. Viewing field needs to be big enough to see all important details
 
 ## Primary Use Case 8 Manage Authorization by Aslanmirza
-![grafik](https://user-images.githubusercontent.com/121950416/236864471-a3d1a743-7cf0-48c2-822f-9107aa902db8.png)
+![Manage Autho  Screenshot](https://github.com/Robin-Kierstein/SoftwareHeros/assets/95697472/bb6e96ad-267c-462b-9fc2-1ccaa2aaaa73)
+
 
 **Name:** Manage Authorization #8
 
