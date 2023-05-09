@@ -132,11 +132,11 @@ seconds. Viewing field needs to be big enough to see all important details
 **Preconditions:** The Owner has the necessary privileges to manage authorizations.
 
 **Success End Condition:**
-*The Owner successfully adds authorizations for external users.
-*The Owner successfully removes authorizations for external users.
-*External users access to resources according to their granted permissions.
-*External users interact with resources according to their granted permissions.
-*External users that are not received authorization are denied access to restricted resources.
+* The Owner successfully adds authorizations for external users.
+* The Owner successfully removes authorizations for external users.
+* External users access to resources according to their granted permissions.
+* External users interact with resources according to their granted permissions.
+* External users that are not received authorization are denied access to restricted resources.
 
 
 **Failed End Condition:**
