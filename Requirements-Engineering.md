@@ -125,16 +125,19 @@ seconds. Viewing field needs to be big enough to see all important details
 
 **Name:** Manage Authorization #8
 
-**Goal:** Manage and control access to resources within a system based on user authorization levels.
+**Goal:** Manage and control access to resources within a system based on external user authorization levels.
 
-**Actors:** Owner, Authorized User, Not Authorized User
+**Actors:** Owner, External User.
 
 **Preconditions:** The Owner has the necessary privileges to manage authorizations.
 
 **Success End Condition:**
-The Owner successfully adds or removes authorizations for users.
-Authorized Users access and interact with resources according to their granted permissions.
-Not Authorized Users are denied access to restricted resources.
+*The Owner successfully adds authorizations for external users.
+*The Owner successfully removes authorizations for external users.
+*External users access to resources according to their granted permissions.
+*External users interact with resources according to their granted permissions.
+*External users that are not received authorization are denied access to restricted resources.
+
 
 **Failed End Condition:**
 The Owner fails to add or remove authorizations for users.
@@ -169,23 +172,23 @@ Periodic review of user authorizations to ensure they remain up-to-date and rele
 **Quality Requirements:**
 
 **Security:**
-All user authorizations information have to be stored and transmitted securely, using encryption methods and secure protocols. 
+* All external user authorizations information have to be stored and transmitted securely, using encryption methods and secure protocols. 
 
 **Usability:**
-Easy user interface for managing authorizations.
-Clear error messages and notifications for users when actions related to authorizations fail or when unauthorized access is attempted.
+* Easy user (Owner) interface for managing authorizations.
+* Clear error messages and notifications for external users when actions related to authorizations fail or when unauthorized access is attempted.
 
 **Performance:**
-Must be able to process authorization requests and updates quickly and efficiently, ensuring minimal delays for users accessing resources.
-The system should be scalable to handle a large number of users and authorization levels without impacting performance.
+* Must be able to process authorization requests and updates quickly and efficiently, ensuring minimal delays for users accessing resources.
+* The system should be scalable to handle a large number of users and authorization levels without impacting performance.
 
 **Reliability:**
-The system should provide consistent and accurate authorization management, preventing any inconsistencies or errors in user permissions.
-Regular backups and recovery procedures should be in place to maintain data integrity and ensure smooth operation in case of system failures or other issues.
+* The system should provide consistent and accurate authorization management, preventing any inconsistencies or errors in user permissions.
+* Regular backups and recovery procedures should be in place to maintain data integrity and ensure smooth operation in case of system failures or other issues.
 
 **Maintainability:**
-Well-structured code to allow easy updates, bug fixes, and enhancements.
-Documentation should be thorough and up-to-date.
+* Well-structured code to allow easy updates, bug fixes, and enhancements.
+* Documentation should be thorough and up-to-date.
 
 **Constraints:**
 
