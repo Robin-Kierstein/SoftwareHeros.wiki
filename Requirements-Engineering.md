@@ -104,10 +104,14 @@ possess needs to be viewed. Preview before printing
 
 **Extensions:**
 3a. The Authorized got no answer on the request (repeat 2)
+
 3b. The Authorized got declined.
+
 3b1. User gives up and looks for a different Document which may also have the
 information (continue with 1)
+
 4a. wrong document is viewed or document is damaged
+
 4a1. Viewer alerts owner (if not owner)
 
 **Sub-Variants:** 6. Viewer may use device which cant view the Document types
