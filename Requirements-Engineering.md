@@ -104,22 +104,22 @@ Performance Requirements:
 ## Primary Use Case 5 View by Tatar 
 **Name:** 5 View
 
-**Goal:** Viewing all owned doucments. Viewing not owned document after request
+**Goal:** Viewing all owned doucments. Viewing not owned document after request for authorization
 
-**Actors:** User( Owner (Patient), Autorized( Nurse, Doctor) )
+**Actors:** User( Owner (Patient), External User( Nurse, Doctor) )
 
 **Preconditions:** User is already registerd. Owner already uploaded file and file
 form. Authorized has an accepted request
 
 **Success End Condition:** User viewed wanted document
 
-**Failed End Condition:** Viewing wrong document / document missing
+**Failed End Condition:** User can mark the Image as damaged, when the image isnt showing or is wrong. The owner can then check damaged Images and reupload them. 
 
 **Trigger:** User is searching for an document. Information that the document may
 possess needs to be viewed. Preview before printing
 
 **Main Success Scenario:**
-1. User found wanted Document after Search and wants to view it
+1. User found wanted Document after #7 Search Document and wants to view it
 2. Authorized places request for viewing rights.
 3. Authorized is accepted to view the document
 4. The document is viewed on the screen
@@ -134,7 +134,7 @@ information (continue with 1)
 
 4a. wrong document is viewed or document is damaged
 
-4a1. Viewer alerts owner (if not owner)
+4a1. User marks Document as damaged
 
 **Sub-Variants:** 6. Viewer may use device which cant view the Document types
 
