@@ -222,3 +222,29 @@ seconds. Viewing field needs to be big enough to see all important details
 * Budget
 * Time
 * Resource Availbility
+
+## Primary Use Case 2 Upload Document by Alnjjar
+
+**Name:**
+#2 Upload Document
+**Goal:**
+Allow Users (Owners or external Users such as Doctors and Nurses) to upload desired Documents to the system.
+**Actors:**
+User (Owner) or external User (Doctor, Nurse).
+**Preconditions:** 
+The User must be registered and logged in before attempting to upload.
+**Successful End Condition:**
+The User is able to upload the desired Document.
+**Failed End Condition:**
+The Owner is notified with a message if the Document upload was unsuccessful.
+**Trigger:**
+The User adds a Document to the system and attempts to upload it.
+**Main Success Scenario:**
+1. The User selects the desired Documents they wish to upload.
+2. The User confirms the upload after verifying the Document's name.
+3. The upload is successful, and the User is notified with a confirmation message.
+**Extensions:**
+- If the User attempts to upload an unsupported Document type, they receive an error message.
+**Sub-Variations:** None
+**Related Information:**
+The system supports the following Document types: PDF, JPG, and PNG.
