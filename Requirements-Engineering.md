@@ -261,4 +261,39 @@ The system supports the following Document types: PDF, JPG, and PNG.
 
 ![Upload Document](https://github.com/Robin-Kierstein/SoftwareHeros/blob/main/Requirements%20Engineering/Upload%20Document.jpeg)
 
+##  Use Case 3 Fill in Metadata by Alnjjar
 
+**Name:**
+#3 Fill in Metadata
+
+**Goal:**
+Enable Users (Owners or external Users such as Doctors and Nurses) to add necessary information to uploaded Documents.
+
+**Actors:**
+User (Owner) or external User (Doctor, Nurse)
+
+**Preconditions:**
+The User must successfully upload a Document to the system.
+
+**Successful End Condition:**
+The User is able to fill in all required metadata fields for the Document.
+
+**Failed End Condition:**
+The User is notified with a message when they fail to fill in mandatory fields marked with a star.
+
+**Trigger:**
+The successful upload of a Document.
+
+**Main Success Scenario:**
+1. The User successfully uploads a Document to the system.
+2. The User is able to fill in all important information for the Document, including the Name of the Doctor, Date, Address, and Prescribed Medication.
+3. The metadata information is successfully added to the Document, and the User is notified with a message.
+
+**Extensions:**
+- If the User fails to fill in all mandatory fields marked with a star, the Document remains in the system with a red mark indicating that the metadata is incomplete.
+
+**Sub-Variations:**
+None.
+
+**Related Information:**
+None.
