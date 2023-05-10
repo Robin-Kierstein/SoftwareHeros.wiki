@@ -101,6 +101,9 @@ Performance Requirements:
 
 * The interface of the system needs to be user friendly
 
+## Primary Use Case 5 View by Tatar
+
+
 ## Primary Use Case 5 View by Tatar 
 **Name:** 5 View
 
@@ -125,6 +128,7 @@ possess needs to be viewed. Preview before printing
 4. The document is viewed on the screen
 
 **Extensions:**
+
 3a. The Authorized got no answer on the request (repeat 2)
 
 3b. The Authorized got declined.
@@ -135,6 +139,9 @@ information (continue with 1)
 4a. wrong document is viewed or document is damaged
 
 4a1. User marks Document as damaged
+
+4b. Owner doesnt want External User to be able to view document anymor
+4b1. Owner can change Authorization (See #8 Manage Authorization)
 
 **Sub-Variants:** 6. Viewer may use device which cant view the Document types
 
