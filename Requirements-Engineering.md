@@ -177,34 +177,32 @@ seconds. Viewing field needs to be big enough to see all important details
 **Failed End Condition:**
 * The System has not updated the authorization for the external users, and the Owner has not made any changes to the authorization.
 
-**Trigger:** The Owner,External User attempts to access or manage resources within the system.
+**Trigger:** The External User send a request to receive authorization.
 
 **Main Success Scenario:**
-1.	In the system, the External User send a request to receive authorization.
+1.	In the system, the External User sends a request to receive authorization.
 2.	In the system, the Owner adds authorization for a user.
 3.	In the system, the user's authorization status is updated accordingly.
 4.	In the system, External Users access resources according to their granted permissions.
+5.	For the External Users a status message appears that the authorization was successful.
 
 **Extensions:**
 
 2a. The Owner needs to modify the authorization level of an existing user in the system.
-
 2a1. The Owner updates the user's authorization level, granting or revoking specific permissions in the system. (Continue with step 3)
-
-2a2. The Owner can remove the authorization for a user in the system. (Continue with step 1)
+2a2.The Owner can deny the authorization for a user in the system. (The authorization attempt ends here) 
+2a3. The Owner can remove the authorization for a user in the system. 
 
 4a. Authorized User requests additional permissions in the system.
+4a1. The Owner reviews the request and decides to grant the additional permissions in the system.  (Continue with step 5)
+4a2. The Owner reviews the request and decides to deny the additional permissions in the System. (The authorization attempt ends here)
 
-4a1. The Owner reviews the request and decides to grant the additional permissions in the system. 
-
-4a2. The Owner reviews the request and decides to deny the additional permissions in the System. 
-(Continue with step 4)
 
 **Sub-Variants:** None
 
 **Related Information:**
 * The authorizations are role-based.
-* Periodic review from the Owner of external user authorizations in the system to ensure they remain up-to-date and relevant.
+* The system does periodic review of external user authorizations to ensure they remain up-to-date and relevant.
 
 ## Quality Requirements and Constraints by Aslanmirza
 
