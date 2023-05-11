@@ -154,7 +154,8 @@ need to be in good quality. Viewing should not need to load longer than 5
 seconds. Viewing field needs to be big enough to see all important details
 
 ## Primary Use Case 8 Manage Authorization by Aslanmirza
-![Manage Autho  Screenshot](https://github.com/Robin-Kierstein/SoftwareHeros/assets/95697472/bb6e96ad-267c-462b-9fc2-1ccaa2aaaa73)
+[Manage Authorization 09.05.2023.pdf](https://github.com/Robin-Kierstein/SoftwareHeros/files/11453411/Manage.Authorization.09.05.2023.pdf)
+
 
 
 **Name:** Manage Authorization #8
