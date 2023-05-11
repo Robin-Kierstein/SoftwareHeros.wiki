@@ -269,7 +269,7 @@ The User adds a Document to the system and attempts to upload it.
 **Related Information:**
 The system supports the following Document types: PDF, JPG, and PNG.
 
-![Upload Document](https://github.com/Robin-Kierstein/SoftwareHeros/blob/main/Requirements%20Engineering/Upload%20Document.jpeg)
+![Upload Document](https://github.com/Robin-Kierstein/SoftwareHeros/blob/main/Requirements%20Engineering/Upload%20Document%20final.jpeg)
 
 ##  Use Case 3 Fill in Metatags by Alnjjar
 
