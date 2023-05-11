@@ -120,7 +120,7 @@ form. Authorized has an accepted request
 
 **Success End Condition:** User viewed wanted document
 
-**Failed End Condition:** User can mark the Image as damaged, when the image isnt showing or is wrong. The owner can then check damaged Images and reupload them. 
+**Failed End Condition:** User can mark the Image as damaged, when the image isnt showing or is wrong. The owner can then check damaged Images and reupload them. If the Image isn't being able to be viewed the system opens an error message on the screen.
 
 **Trigger:** User is searching for an document. Information that the document may
 possess needs to be viewed. Preview before printing
