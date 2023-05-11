@@ -43,7 +43,8 @@
 ![grafik](https://user-images.githubusercontent.com/121950416/236854501-d1bcd95c-7c98-48bd-8de0-2a65a33e82cb.png)
 
 ## Use Case Diagram by Aslanmirza, Tatar, Alnjjar, Kierstein
-![Document Management Screenshot](https://github.com/Robin-Kierstein/SoftwareHeros/assets/95697472/d899a088-8b63-403e-8b00-088b3b8cc246)
+[Use Case Neu.pdf](https://github.com/Robin-Kierstein/SoftwareHeros/files/11453214/Use.Case.Neu.pdf)
+
 
 
 ## Primary Use Case 7 Search by Kierstein
