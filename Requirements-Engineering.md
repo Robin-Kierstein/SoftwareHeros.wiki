@@ -262,7 +262,7 @@ The User adds a Document to the system and attempts to upload it.
 3. The upload is successful, and the User is notified with a confirmation message.
 
 **Extensions:**
-- If the User attempts to upload an unsupported Document type, they receive an error message.
+2.a.1If the User attempts to upload an unsupported Document type, they receive an error message(return to step 1).
 
 **Sub-Variations:** None.
 
