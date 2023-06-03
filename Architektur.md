@@ -7,5 +7,4 @@
 ![grafik](https://github.com/Robin-Kierstein/SoftwareHeros/assets/121950416/be558e7b-10d3-4264-97d3-21c44e6b6fae)
 
 ## Interfaces
-![grafik](https://github.com/Robin-Kierstein/SoftwareHeros/assets/121950416/badf7644-a8b2-4df0-84d4-1a1df3ad2ff9)
-
+![grafik](https://github.com/Robin-Kierstein/SoftwareHeros/assets/121950416/8600279e-a020-43b7-a74c-6dac7a1dfca8)
