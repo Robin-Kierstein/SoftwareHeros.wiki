@@ -13,7 +13,7 @@
 
 # Testing für #10 Login
 ## Methoden Code
-![grafik](https://github.com/Robin-Kierstein/SoftwareHeros/assets/121950416/903e6c3b-1c85-4350-9ee5-542501eebe7b)
+![grafik](https://github.com/Robin-Kierstein/SoftwareHeros/assets/121950416/63e59ab1-5915-4541-9abd-6356c92eda2d)
 
 ## Control Flow Graph
 ![grafik](https://github.com/Robin-Kierstein/SoftwareHeros/assets/121950416/2b64bac1-5e7e-47d1-8aab-7f9c3cbdf791)
