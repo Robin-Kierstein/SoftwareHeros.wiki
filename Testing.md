@@ -1,4 +1,10 @@
 # Testing für #1 Register
+Function coverage: 2/2
+
+Statement coverage: 23/25
+
+Branch coverage 11/12
+
 ## Methoden Code
 ![grafik](https://github.com/Robin-Kierstein/SoftwareHeros/assets/121950416/4a2b7f53-ef4d-483f-afa5-226da18e6d8d)
 
@@ -12,6 +18,12 @@
 ![grafik](https://github.com/Robin-Kierstein/SoftwareHeros/assets/121950416/1a22355f-dc4f-4993-8962-9eb3bb87c010)
 
 # Testing für #10 Login
+Function coverage: 1/1
+
+Statement coverage: 29/31
+
+Branch coverage: 11/12
+
 ## Methoden Code
 ![grafik](https://github.com/Robin-Kierstein/SoftwareHeros/assets/121950416/63e59ab1-5915-4541-9abd-6356c92eda2d)
 
